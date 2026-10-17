@@ -1,14 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Our work</title>
-</head>
-<body>
-    <h1>Weddings</h1>
-    <div class="portfolio-container">
-        {% for item in items %}
-            <img src="{{ item.image.url }}" alt="{{ item.alt_text }}">
-        {% endfor %}
+{% extends "base.html" %}
+
+{% block title %}Portfolio | Axis & Co.{% endblock %}
+
+{% block content %}
+<section class="portfolio-page">
+    <div class="portfolio-header">
+        <h1>Our work</h1>
+        <div class="subtitle">
+            <p>Moments captured. Stories remembered.</p>
+        </div>
     </div>
-</body>
-</html>
+    <div class="portfolio-grid">
+        {% for item in items %}
+        <div class="portfolio-item">
+            <img src="{{ item.image.url }}" alt="{{ item.alt_text }}">
+            <img alt="placeholder 1">
+            <img alt="placeholder 2">
+        {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

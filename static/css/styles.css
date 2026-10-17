@@ -33,7 +33,6 @@ body {
     flex-direction: column;
     gap: 4px; /* Space between links */
 
-    /* ✨ THE TRANSITION MAGIC ✨ */
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px); /* Starts slightly higher up */
@@ -122,7 +121,7 @@ body {
     overflow-x: hidden;
 }
 
-.booking-subtitle {
+.subtitle {
     font-size: 15px;
     color: #b8bfd1;
     text-align: center;
@@ -171,6 +170,26 @@ body {
 
 .form-row input {
     padding: 12px;
+}
+
+.portfolio-page {
+    padding: 0px 50px;
+}
+
+.portfolio-header {
+    text-align: center;
+    padding-right: 30px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio-item{
+    overflow: hidden;
+    border-radius: 6px;
 }
 
 .testimonial-track {
