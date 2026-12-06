@@ -238,14 +238,47 @@ body {
 }
 
 .testimonial-card {
-    min-width: 300px;
-    padding: 25px;
-    border: 1px solid white;
-    border-radius: 8px;
+    flex-shrink: 0;
+    width: 380px;
+    min-height: 220px;
+    padding: 35px;
+    box-sizing: border-box;
+
+    background-color: #ffffff;
+    border: 1px solid #e5e5eb;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-quote {
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #020318;
+    margin: 0;
+}
+
+.testimonial-quote::before {
+    content: "“";
+    font-size: 60px;
+    color: rgba(2, 3, 24, 0.25);
 }
 
 .testimonial-client {
-    margin-top: 20px;
+    margin-top: 25px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #020318;
+}
+
+.testimonial-slider:hover .testimonial-track {
+    animation-play-state: paused;
 }
 
 .testimonial-slider {
